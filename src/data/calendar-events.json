@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "version": 66,
+  "version": 67,
   "events": {
     "citizen-attesa-eco-drive-50-2026": {
       "editorial": "approved",
@@ -461,7 +461,7 @@
           "claim": "planned",
           "url": "https://www.lorierwatches.com/products/watch-astra-white-nodate-bracelet-278081",
           "quote": "Ships late December 2026",
-          "checkedAt": "2026-12-12T11:58:23.867Z",
+          "checkedAt": "2026-12-13T20:19:52.865Z",
           "accepted": true
         }
       ],
@@ -491,8 +491,8 @@
       "allowedSources": [
         "https://www.lorierwatches.com/products/watch-astra-white-nodate-bracelet-278081"
       ],
-      "semanticVerifiedAt": "2026-12-12T11:58:23.867Z",
-      "acceptedRequestAt": "2026-12-12T11:58:23.544Z"
+      "semanticVerifiedAt": "2026-12-13T20:19:52.865Z",
+      "acceptedRequestAt": "2026-12-13T20:19:52.495Z"
     },
     "omega-james-bond-spectre-2026": {
       "editorial": "approved",
